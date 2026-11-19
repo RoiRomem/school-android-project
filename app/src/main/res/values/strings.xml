@@ -1,3 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">ProScouter</string>
+
+    <string name="app_name">ProScout FRC</string>
+
+    <!-- Tabs -->
+    <string name="tab_log_in">Log in</string>
+    <string name="tab_sign_up">Sign up</string>
+
+    <!-- Header & Copy -->
+    <string name="login_welcome_title">Welcome back.</string>
+    <string name="login_welcome_subtitle">Join your account and get ready to scout.</string>
+
+    <!-- Form Labels & Hints -->
+    <string name="label_username">Username</string>
+    <string name="hint_username">Enter your username</string>
+    <string name="label_password">password</string>
+    <string name="hint_password">Enter your password</string>
+
+    <!-- Actions -->
+    <string name="action_cant_access_account">Can\'t access your account? contact us!</string>
+    <string name="action_log_in_to_account">Log in to Account</string>
+
+    <!-- Sign Up Header & Copy -->
+    <string name="signup_welcome_title">Your journey starts here.</string>
+    <string name="signup_welcome_subtitle">Create your account and join your team’s workplace.</string>
+
+    <!-- Sign Up Form Labels, Hints & Helpers -->
+    <string name="label_email">Email</string>
+    <string name="hint_email">Enter your email</string>
+    <string name="label_password_signup">Password</string>
+    <string name="helper_password_rules">Use at least 8 characters. Share with no one.</string>
+    <string name="label_confirm_password">Confirm password</string>
+    <string name="hint_confirm_password">Re-enter your password</string>
+
+    <!-- Sign Up Actions -->
+    <string name="action_create_account">Create Account</string>
+    <string name="action_already_have_account">Already have an account? Log in.</string>
 </resources>
