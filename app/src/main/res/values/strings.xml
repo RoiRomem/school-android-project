@@ -36,4 +36,6 @@
     <!-- Sign Up Actions -->
     <string name="action_create_account">Create Account</string>
     <string name="action_already_have_account">Already have an account? Log in.</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>

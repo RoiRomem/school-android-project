@@ -7,7 +7,16 @@
     <color name="divider_subtle">#EAECF0</color>
     <color name="input_border_default">#98A2B3</color>
 
-        <color name="text_primary">#1D2939</color>
+    <color name="text_primary">#1D2939</color>
     <color name="text_secondary">#667085</color>
     <color name="text_link">#155EEF</color>
+    <color name="nav_bar_background">#FFFFFF</color>
+    <color name="nav_bar_top_divider">#E5E7EB</color>
+
+    <color name="nav_blue_primary">#0B57D0</color>
+    <color name="nav_item_bg_selected">#F8FAFF</color>
+
+    <color name="nav_item_bg_unselected">#F3F5F8</color>
+    <color name="nav_item_border_unselected">#E2E6ED</color>
+    <color name="nav_content_unselected">#475569</color>
 </resources>
