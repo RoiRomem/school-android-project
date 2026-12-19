@@ -28,7 +28,7 @@
         app:layout_constraintStart_toStartOf="parent" />
 
     <!-- Modular Bottom Navigation Bar -->
-    <com.yourpackage.ui.navigation.ProScoutBottomNavView
+    <com.example.proscouter.ProScoutBottomNavView
         android:id="@+id/bottomNavView"
         android:layout_width="0dp"
         android:layout_height="wrap_content"

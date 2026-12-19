@@ -10,7 +10,6 @@ import com.example.proscouter.MainActivity;
 import com.example.proscouter.R;
 import com.example.proscouter.firebase.fbconst;
 import com.google.android.material.tabs.TabLayout;
-import com.google.firebase.auth.FirebaseUser;
 
 public class AuthActivity extends AppCompatActivity {
 
@@ -19,19 +18,20 @@ public class AuthActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_auth);
 
         if (fbconst.auth.getCurrentUser() != null) {
             Intent intent = new Intent(AuthActivity.this, MainActivity.class);
             intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
             startActivity(intent);
+            finish();
+            return;
         }
 
-        tabLayout = findViewById(R.id.tabLayoutAuth);
+        setContentView(R.layout.activity_auth);
 
-        TabLayout tabLayoutAuth = findViewById(R.id.tabLayoutAuth);
-        tabLayoutAuth.addTab(tabLayoutAuth.newTab().setText(R.string.tab_log_in));
-        tabLayoutAuth.addTab(tabLayoutAuth.newTab().setText(R.string.tab_sign_up));
+        tabLayout = findViewById(R.id.tabLayoutAuth);
+        tabLayout.addTab(tabLayout.newTab().setText(R.string.tab_log_in));
+        tabLayout.addTab(tabLayout.newTab().setText(R.string.tab_sign_up));
 
         if (savedInstanceState == null) {
             replaceFragment(new LoginFragment());

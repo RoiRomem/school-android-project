@@ -4,10 +4,9 @@ import androidx.annotation.DrawableRes;
 import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
 
-import com.example.proscouter.R;
 import com.example.proscouter.ui.fragments.AiStrategyFragment;
 import com.example.proscouter.ui.fragments.HomeFragment;
-import com.example.proscouter.ui.fragments.ScoutingFormsFragment;
+import com.example.proscouter.ui.fragments.ScoutingFormsHubFragment;
 import com.example.proscouter.ui.fragments.SettingsFragment;
 import com.example.proscouter.ui.fragments.TbaDataFragment;
 
@@ -16,7 +15,7 @@ public enum NavTab {
         @NonNull
         @Override
         public Fragment createFragment() {
-            return new ScoutingFormsFragment();
+            return new ScoutingFormsHubFragment();
         }
     },
     TBA_DATA("tab_tba", "TBA data", R.drawable.ic_nav_tba) {

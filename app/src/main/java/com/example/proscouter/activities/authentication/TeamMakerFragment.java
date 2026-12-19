@@ -6,6 +6,7 @@ import android.util.Base64;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
@@ -17,6 +18,7 @@ import com.example.proscouter.R;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.materialswitch.MaterialSwitch;
 import com.google.android.material.textfield.TextInputEditText;
+import com.google.android.material.textfield.TextInputLayout;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.firestore.DocumentReference;
@@ -36,6 +38,8 @@ import java.util.Map;
 
 public class TeamMakerFragment extends Fragment {
     private TextInputEditText etTeamNum, etPasskey, etPasskeyConf;
+    private TextView tvConfirmPasskeyLabel;
+    private TextInputLayout tilConfirmPasskey;
     private MaterialButton btCreateTeam;
     private MaterialSwitch switchCreateTeam;
 
@@ -79,14 +83,15 @@ public class TeamMakerFragment extends Fragment {
         etTeamNum = view.findViewById(R.id.etTeamNumber);
         etPasskey = view.findViewById(R.id.etTeamPasskey);
         etPasskeyConf = view.findViewById(R.id.etConfirmPasskey);
+        tvConfirmPasskeyLabel = view.findViewById(R.id.tvConfirmPasskeyLabel);
+        tilConfirmPasskey = view.findViewById(R.id.tilConfirmPasskey);
         btCreateTeam = view.findViewById(R.id.btnCreateTeam);
         switchCreateTeam = view.findViewById(R.id.switchCreateTeam);
 
         if (switchCreateTeam != null) {
-            switchCreateTeam.setOnCheckedChangeListener((buttonView, isChecked) -> {
-                etPasskeyConf.setVisibility(isChecked ? View.VISIBLE : View.GONE);
-                btCreateTeam.setText(isChecked ? "Create Team" : "Join Team");
-            });
+            updateConfirmPasskeyVisibility(switchCreateTeam.isChecked());
+            switchCreateTeam.setOnCheckedChangeListener((buttonView, isChecked) ->
+                    updateConfirmPasskeyVisibility(isChecked));
         }
 
         btCreateTeam.setOnClickListener(v -> {
@@ -127,6 +132,17 @@ public class TeamMakerFragment extends Fragment {
                 joinTeam(teamNum, passkey);
             }
         });
+    }
+
+    private void updateConfirmPasskeyVisibility(boolean isCreating) {
+        int visibility = isCreating ? View.VISIBLE : View.GONE;
+        if (tvConfirmPasskeyLabel != null) {
+            tvConfirmPasskeyLabel.setVisibility(visibility);
+        }
+        if (tilConfirmPasskey != null) {
+            tilConfirmPasskey.setVisibility(visibility);
+        }
+        btCreateTeam.setText(isCreating ? "Create Team" : "Join Team");
     }
 
     public void joinTeam(int teamNum, String teamPasskey) {

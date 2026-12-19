@@ -88,12 +88,9 @@ public class SignUpFragment extends Fragment {
                                     user.updateProfile(profileUpdates);
                                 }
 
-                                Bundle bundle = new Bundle();
-                                bundle.putString("username_key", "Alex");
-                                bundle.putInt("user_id", 42);
+                                if (!isAdded()) return;
 
-                                TeamMakerFragment fragmentB = new TeamMakerFragment();
-                                fragmentB.setArguments(bundle);
+                                TeamMakerFragment fragmentB = TeamMakerFragment.newInstance(username);
 
                                 getParentFragmentManager().beginTransaction()
                                         .replace(R.id.fragmentContainer, fragmentB)

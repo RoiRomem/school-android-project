@@ -38,4 +38,50 @@
     <string name="action_already_have_account">Already have an account? Log in.</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Bottom Nav Fragment Titles -->
+    <string name="title_scouting_forms">Scouting forms</string>
+    <string name="title_tba_data">TBA data</string>
+    <string name="title_home">Home</string>
+    <string name="title_ai_strategy">AI strategy</string>
+    <string name="title_settings">Settings</string>
+    <string name="action_sign_out">Sign out</string>
+
+    <!-- Status Banner -->
+    <string name="sync_status_workspace">Synced · Team 254 workspace</string>
+
+    <!-- Home Screen -->
+    <string name="home_team_overline">TEAM 254</string>
+    <string name="home_ready_title">Ready to scout.</string>
+    <string name="home_event_subtitle">Silicon Valley Regional · Demo event</string>
+    <string name="home_next_assignment">Next assignment</string>
+    <string name="home_next_match">Qual 18 · Team 1678</string>
+    <string name="home_next_station">Blue alliance · Station 2</string>
+    <string name="home_start_scouting">Start scouting</string>
+    <string name="home_menu_scouting_title">Scouting</string>
+    <string name="home_menu_scouting_subtitle">Capture auto, teleop &amp; endgame</string>
+    <string name="home_menu_tba_title">TBA Data</string>
+    <string name="home_menu_tba_subtitle">Events, teams &amp; public match data</string>
+    <string name="home_menu_ai_title">AI Strategy</string>
+    <string name="home_menu_ai_subtitle">Reports &amp; picklist suggestions</string>
+    <string name="home_menu_settings_title">Settings &amp; Data Security</string>
+    <string name="home_menu_settings_subtitle">Team access, sync &amp; configuration</string>
+
+    <!-- Settings & Data Security Screen -->
+    <string name="settings_toolbar_title">Settings &amp; Data Security</string>
+    <string name="settings_workspace_title">Team 254 workspace</string>
+    <string name="settings_workspace_subtitle">Signed in as team administrator · Demo</string>
+    <string name="settings_active_event_title">Active event</string>
+    <string name="settings_active_event_subtitle">Silicon Valley Regional · Demo</string>
+    <string name="settings_realtime_sync_title">Real-time sync</string>
+    <string name="settings_realtime_sync_subtitle">Share saved scouting with your team automatically.</string>
+    <string name="settings_export_title">Export scouting data</string>
+    <string name="settings_export_subtitle">CSV · Team 254 records only</string>
+    <string name="settings_security_card_title">Your team’s data stays separate</string>
+    <string name="settings_security_card_body_1">Your team number and unique passkey unlock only Team 254’s scouting, reports and picklists.</string>
+    <string name="settings_security_card_body_2">Other teams cannot access this workspace. TBA information is public; your scouting is not.</string>
+    <string name="settings_offline_title">No connection? Keep scouting.</string>
+    <string name="settings_offline_body">Saved entries stay on this device and queue for sync. Wait for sync before logging out.</string>
+    <string name="settings_manage_passkey">Manage team passkey</string>
+    <string name="settings_log_out">Log out</string>
 </resources>
